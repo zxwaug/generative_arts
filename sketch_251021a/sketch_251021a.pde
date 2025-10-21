@@ -6,7 +6,7 @@ float d1 = 1;
 float d2 = 0.5;
 float f = 0.035;
 float k = 0.058;
-int scale = 10;
+int scale = 5;
 int rows, columns;
 
 void setup(){
@@ -50,10 +50,10 @@ void update(){
       Anext[r][c] += A[wrap(r+1, rows)][wrap(c-1, columns)]*d1*0.05;
       Anext[r][c] += A[wrap(r+1, rows)][wrap(c+1, columns)]*d1*0.05;
       
-      Anext[r][c] += A[wrap(r-1, rows)][wrap(c, columns)]*d1*0.02;
-      Anext[r][c] += A[wrap(r+1, rows)][wrap(c, columns)]*d1*0.02;
-      Anext[r][c] += A[wrap(r, rows)][wrap(c-1, columns)]*d1*0.02;
-      Anext[r][c] += A[wrap(r, rows)][wrap(c+1, columns)]*d1*0.02;
+      Anext[r][c] += A[wrap(r-1, rows)][wrap(c, columns)]*d1*0.2;
+      Anext[r][c] += A[wrap(r+1, rows)][wrap(c, columns)]*d1*0.2;
+      Anext[r][c] += A[wrap(r, rows)][wrap(c-1, columns)]*d1*0.2;
+      Anext[r][c] += A[wrap(r, rows)][wrap(c+1, columns)]*d1*0.2;
       
       Anext[r][c] += -1*A[r][c]*d1;
       
@@ -70,10 +70,10 @@ void update(){
       Bnext[r][c] += B[wrap(r+1, rows)][wrap(c-1, columns)]*d2*0.05;
       Bnext[r][c] += B[wrap(r+1, rows)][wrap(c+1, columns)]*d2*0.05;
       
-      Bnext[r][c] += B[wrap(r-1, rows)][wrap(c, columns)]*d2*0.02;
-      Bnext[r][c] += B[wrap(r+1, rows)][wrap(c, columns)]*d2*0.02;
-      Bnext[r][c] += B[wrap(r, rows)][wrap(c-1, columns)]*d2*0.02;
-      Bnext[r][c] += B[wrap(r, rows)][wrap(c+1, columns)]*d2*0.02;
+      Bnext[r][c] += B[wrap(r-1, rows)][wrap(c, columns)]*d2*0.2;
+      Bnext[r][c] += B[wrap(r+1, rows)][wrap(c, columns)]*d2*0.2;
+      Bnext[r][c] += B[wrap(r, rows)][wrap(c-1, columns)]*d2*0.2;
+      Bnext[r][c] += B[wrap(r, rows)][wrap(c+1, columns)]*d2*0.2;
       
       Bnext[r][c] += -1*B[r][c]*d2;
       
